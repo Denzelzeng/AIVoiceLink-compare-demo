@@ -1,6 +1,6 @@
 # Bridge 安装包
 
-当前下载文件：
+腾讯云站点 v1.0.3 下载文件（安装包单独部署）：
 
-- `AIVoiceLinkBridge-v1.0.0-windows-x64(4).exe`（Windows x64）
-- `AIVoiceLinkBridge_1.0.0_aarch64-53d0bf66.dmg`（Mac Apple 芯片）
+- `AIVoiceLinkBridge-v1.0.3-windows-x64.exe`（Windows x64）
+- `AIVoiceLinkBridge-1.0.3-macOS-arm64.dmg`（Mac Apple 芯片）
